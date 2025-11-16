@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            border: 1px solid #ddd;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            font-weight: 300;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .content {
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        .mission, .team, .values {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #34495e;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .values p {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .values p:before {
+            content: "•";
+            color: #34495e;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .back-link {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #2c3e50;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        
+        .back-link:hover {
+            background: #1a252f;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>About Us</h1>
+        
+        <div class="content">
+            <div class="mission">
+                <h2>Our Mission</h2>
+                <p>We are dedicated to providing innovative solutions that empower businesses and individuals to achieve their goals. Our team of experts works tirelessly to deliver exceptional products and services that make a real difference in people's lives.</p>
+            </div>
+            
+            <div class="team">
+                <h2>Our Team</h2>
+                <p>Founded in 2020, our company brings together talented professionals from diverse backgrounds. With expertise in technology, design, and business strategy, we're committed to pushing the boundaries of what's possible.</p>
+            </div>
+            
+            <div class="values">
+                <h2>Our Values</h2>
+                <p>Innovation: We constantly explore new ideas and technologies</p>
+                <p>Quality: We deliver nothing but the best to our customers</p>
+                <p>Integrity: We believe in transparency and ethical business practices</p>
+                <p>Collaboration: We work together to achieve common goals</p>
+            </div>
+        </div>
+        
+        <a href="/" class="back-link">← Back to Homepage</a>
+    </div>
+</body>
+</html>

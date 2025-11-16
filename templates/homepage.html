@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - Welcome</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #333;
+        }
+        
+        .container {
+            background: #ffffff;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            text-align: center;
+            max-width: 800px;
+            width: 90%;
+            border: 1px solid #ddd;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 3em;
+            font-weight: 300;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .intro {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            color: #555;
+        }
+        
+        .intro p {
+            margin-bottom: 15px;
+        }
+        
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 15px 30px;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        .btn-login {
+            background: #34495e;
+            border: 2px solid #2c3e50;
+        }
+        
+        .btn-about {
+            background: #7f8c8d;
+            border: 2px solid #636e72;
+        }
+        
+        .btn-contact {
+            background: #2c3e50;
+            border: 2px solid #1a252f;
+        }
+        
+        .btn-login:hover {
+            background: #2c3e50;
+        }
+        
+        .btn-about:hover {
+            background: #636e72;
+        }
+        
+        .btn-contact:hover {
+            background: #1a252f;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .nav-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Our Platform</h1>
+        
+        <div class="intro">
+            <p>Discover amazing features and services designed to make your life easier. 
+            Our platform offers innovative solutions tailored to meet your needs with 
+            exceptional quality and reliability.</p>
+            
+            <p>Join thousands of satisfied users who have transformed their experience 
+            with our cutting-edge technology and dedicated support team.</p>
+        </div>
+        
+        <div class="nav-buttons">
+            <a href="/login/" class="btn btn-login">Login</a>
+            <a href="/about/" class="btn btn-about">About Us</a>
+            <a href="/contact/" class="btn btn-contact">Contact Us</a>
+        </div>
+    </div>
+</body>
+</html>
